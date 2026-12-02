@@ -1,0 +1,9 @@
+[submodule "themes/paige"]
+	path = themes/paige
+	url = https://github.com/willfaught/paige
+[submodule "themes/ananke"]
+	path = themes/ananke
+	url = https://github.com/gohugo-ananke/ananke
+[submodule "hugo-paper"]
+	path = hugo-paper
+	url = https://github.com/nanxiaobei/hugo-paper

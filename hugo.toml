@@ -1,0 +1,11 @@
+baseURL = "https://www.sleepyjezart.com/"
+locale = "en"
+DefaultContentLanguage = "en"
+
+author = "Jezabel Boni"
+copyright = "© 2026, Jezabel Boni"
+
+title = "Sleepy Jez Art"
+
+
+theme = "hugo-paper"
