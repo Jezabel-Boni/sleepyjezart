@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Sleepy Jez Art</title>
-		<link>https://www.sleepyjezart.com/</link>
+		<link>http://localhost:1313/</link>
 		<description>Recent content on Sleepy Jez Art</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -14,19 +14,19 @@
 		
 			<lastBuildDate>Wed, 02 Dec 2026 09:30:34 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.sleepyjezart.com/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Home</title>
-				<link>https://www.sleepyjezart.com/home/</link>
+				<link>http://localhost:1313/home/</link>
 				<pubDate>Wed, 02 Dec 2026 09:30:34 +0000</pubDate>
-				<guid>https://www.sleepyjezart.com/home/</guid>
+				<guid>http://localhost:1313/home/</guid>
 				<description>&lt;p&gt;Website under construction!&#xA;Thank you for visiting, please stay tuned!&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Website under construction!</title>
-				<link>https://www.sleepyjezart.com/</link>
+				<link>http://localhost:1313/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://www.sleepyjezart.com/</guid>
+				<guid>http://localhost:1313/</guid>
 				<description>&lt;p&gt;Thank you for visiting&lt;/p&gt;&#xA;&lt;p&gt;In the meantime please check out my socials on:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://bsky.app/profile/sleepyjez.bsky.social&#34;&gt;Bluesky&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://cara.app/sleepyjez/all&#34;&gt;Cara&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>

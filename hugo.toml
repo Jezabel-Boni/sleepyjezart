@@ -9,3 +9,7 @@ title = "Sleepy Jez Art"
 
 
 theme = "hugo-paper"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
